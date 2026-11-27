@@ -1,0 +1,8 @@
+# Proyek Windows: semua file teks memakai CRLF, di PC mana pun repo di-clone.
+# Penting untuk .cmd (baris LF bisa membuat cmd.exe salah membaca label/perintah).
+* text=auto eol=crlf
+*.ps1  text eol=crlf
+*.cmd  text eol=crlf
+*.json text eol=crlf
+*.md   text eol=crlf
+*.png  binary

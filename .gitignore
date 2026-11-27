@@ -1,0 +1,32 @@
+# =============================================================================
+# .gitignore ITDiag
+# =============================================================================
+
+# Config asli berisi data jaringan kantor (domain, IP DNS/file server/gateway).
+# Yang di-push hanya template: config.example.json -> salin jadi config.json lalu isi.
+config.json
+
+# Laporan & log. Normalnya tersimpan di %LOCALAPPDATA%\ITDiag (di luar repo),
+# ini hanya berjaga-jaga jika ada yang tersalin ke folder proyek.
+reports/
+logs/
+ITDiag_*.html
+ITDiag_*.json
+*.log
+
+# Screenshot uji GUI (-ScreenshotPath)
+*.png
+
+# File sementara / cadangan
+*.tmp
+*.bak
+*~
+
+# File sistem Windows / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Pengaturan lokal Claude Code (CLAUDE.md tetap di-push)
+.claude/settings.local.json

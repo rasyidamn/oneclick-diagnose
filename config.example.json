@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Domain": "ISI_NAMA_DOMAIN",
+  "Gateway": "ISI_IP_GATEWAY",
+  "DnsServers": ["ISI_IP_DNS"],
+  "FileServer": "ISI_IP_FILE_SERVER",
+  "DriveMappings": [],
+  "InternetHosts": {
+    "Ping": ["8.8.8.8"],
+    "Resolve": ["google.com"]
+  },
+  "Thresholds": {
+    "DiskWarnPct": 15,
+    "DiskFailPct": 5,
+    "UptimeWarnDays": 14,
+    "PasswordWarnDays": 7,
+    "PingTimeoutMs": 1000,
+    "PingCount": 2,
+    "UpdateWarnDays": 45,
+    "UpdateFailDays": 90,
+    "EventLookbackDays": 7,
+    "CrashWarnCount": 1,
+    "CrashFailCount": 3,
+    "RamWarnPct": 90,
+    "CpuWarnPct": 85,
+    "DiskBusyWarnPct": 90,
+    "StartupWarnCount": 15,
+    "AppCrashWarnCount": 3
+  },
+  "TimeoutSec": {
+    "Default": 20
+  }
+}
